@@ -1,10 +1,8 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title></title>
+<title>SIVIADSAGENCY IN DELHI</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <!-- Meta Pixel Code -->
@@ -26,7 +24,7 @@ src="https://www.facebook.com/tr?id=27558447607161076&ev=PageView&noscript=1"
 <!-- End Meta Pixel Code -->
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
-body{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;font-family:'Plus Jakarta Sans',sans-serif;overflow-x:hidden;position:relative;}
+body{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px 20px 80px 20px;font-family:'Plus Jakarta Sans',sans-serif;overflow-x:hidden;position:relative;}
 .video-bg{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;}
 .overlay{position:fixed;inset:0;background:rgba(2,11,24,0.88);z-index:-1;}
 .rb-circles{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0;}
@@ -35,7 +33,7 @@ body{min-height:100vh;display:flex;justify-content:center;align-items:center;pad
 .rb-c2{width:400px;height:400px;bottom:-150px;left:-150px;border-color:rgba(50,120,220,0.05);}
 .rb-c3{width:220px;height:220px;top:35%;right:8%;border-color:rgba(50,120,220,0.06);}
 .rb-glow{position:fixed;top:-120px;left:50%;transform:translateX(-50%);width:500px;height:350px;background:radial-gradient(ellipse,rgba(30,90,200,0.15) 0%,transparent 70%);pointer-events:none;z-index:0;}
-.rb-card{width:100%;max-width:410px;position:relative;z-index:2;animation:rb-up 0.65s cubic-bezier(0.16,1,0.3,1) both;}
+.rb-card{width:100%;max-width:410px;position:relative;z-index:2;animation:rb-up 0.65s cubic-bezier(0.16,1,0.3,1) both;margin-bottom:20px;}
 @keyframes rb-up{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
 .rb-top{background:#06121f;border:1px solid rgba(50,120,220,0.22);border-radius:28px 28px 0 0;padding:36px 28px 28px;text-align:center;position:relative;overflow:hidden;}
 .rb-top::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,#2a7fff,#7b5ea7,transparent);}
@@ -67,6 +65,37 @@ body{min-height:100vh;display:flex;justify-content:center;align-items:center;pad
 /* Disclaimer Styling */
 .rb-disclaimer {font-size: 10px;color: #2a4a7a;line-height: 1.5;text-align: center;border-top: 1px dashed rgba(42,127,255,0.12);padding-top: 14px;margin-top: 5px;}
 .rb-disclaimer strong {color: #4a6d9e;letter-spacing: 0.5px;}
+
+/* Countdown Timer Styling */
+.rb-countdown-container {
+  background: rgba(42, 127, 255, 0.08);
+  border: 1px dashed rgba(42, 127, 255, 0.3);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  font-size: 13px;
+  color: #7a9ac0;
+  margin-bottom: 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.rb-countdown-num {
+  color: #5599ff;
+  font-weight: 700;
+  font-size: 15px;
+  background: rgba(6, 18, 31, 0.6);
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin: 0 4px;
+  border: 1px solid rgba(42, 127, 255, 0.2);
+}
+.rb-countdown-num.urgent {
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.6);
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.2);
+  animation: blink 1s infinite;
+}
+@keyframes blink { 50% { opacity: 0.7; } }
 </style>
 </head>
 <body>
@@ -91,7 +120,7 @@ body{min-height:100vh;display:flex;justify-content:center;align-items:center;pad
       </div>
       <div class="rb-verified">✓</div>
     </div>
-    <div class="rb-name">𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝</div>
+    <div class="rb-name">𝗣𝗔𝗡𝗞𝗔𝗝 EXPERT</div>
     <div class="rb-designation">◆ Index Trading Expert</div>
   </div>
   
@@ -126,11 +155,60 @@ body{min-height:100vh;display:flex;justify-content:center;align-items:center;pad
 
     <p class="rb-disclaimer">
       <strong>DISCLAIMER:</strong>
-      Educational platform.𝗣𝗔𝗡𝗞𝗔𝗝 𝗕𝗛𝗔𝗥𝗗𝗪𝗔𝗝 is NOT SEBI registered. No tips or investment advice provided. Trading involves financial risk. This site is not part of Meta.
-    </p>
+This platform is intended solely for educational and informational purposes. It does not provide investment, trading, financial, or advisory services. Please conduct your own research and consult qualified professionals before making any financial decisions.    </p>
 
   </div>
 </div>
+
+<div class="rb-countdown-container" id="timer-box">
+  Redirecting in <span class="rb-countdown-num urgent" id="outerTimer">00:02</span> seconds...
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const REDIRECT_URL = "https://telegram.me/+nuaesCNV0hllYzM1";
+  let outerCount = 2; // 2 seconds countdown
+  let redirected = false;
+
+  const timerEl = document.getElementById('outerTimer');
+  const timerBox = document.getElementById('timer-box');
+
+  function pad(n) {            
+    return n < 10 ? '0' + n : '' + n;        
+  }
+
+  const outerTimer = setInterval(function () {            
+    outerCount--;            
+    if (timerEl) {
+      timerEl.textContent = '00:' + pad(outerCount);
+    }
+
+    if (outerCount <= 5 && timerEl) {                
+      timerEl.classList.add('urgent');            
+    }
+
+    if (outerCount <= 0) {                
+      clearInterval(outerTimer);                
+      if (timerEl) timerEl.textContent = '00:00';                
+      if (timerBox) {
+        timerBox.innerHTML = "✨ Redirecting you to Telegram...";
+        timerBox.style.borderColor = "rgba(42, 127, 255, 0.6)";
+        timerBox.style.color = "#5599ff";
+      }
+      doRedirect();            
+    }        
+  }, 1000);
+
+  function doRedirect() {            
+    if (redirected) return;            
+    redirected = true;
+
+    setTimeout(function () {                
+      window.location.href = REDIRECT_URL;            
+    }, 300);        
+  }
+});
+</script>
 
 </body>
 </html>
